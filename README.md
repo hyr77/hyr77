@@ -17,3 +17,20 @@ Wassertank von Super-Kamiokande. Die Lernreihenfolge führt in fünf Etappen:
 
 Etiketten, Leitfragen und Denkfehler-Anker in der Infografik sind didaktische
 Ergänzungen, keine Zitate.
+
+## Dateien
+
+- `lern_schaubild_protonenzerfall_16x9.png` — fertige Infografik (1920×1080)
+- `lern_schaubild.py` — Generator-Skript (Python 3 + Pillow + DejaVu Sans)
+
+## Infografik neu erzeugen
+
+```
+python3 lern_schaubild.py
+```
+
+Wird DejaVu Sans nicht automatisch gefunden:
+
+```
+DEJAVU_FONT_DIR=/pfad/zu/fonts python3 lern_schaubild.py
+```
